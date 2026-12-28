@@ -2,6 +2,7 @@
 
 instances:
   - url: linearlead.docs.buildwithfern.com
+    custom-domain: docs.linearlead.it
 
 title: linearlead
 
